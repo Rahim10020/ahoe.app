@@ -53,7 +53,11 @@ Police : Inter, embarquée dans l'app, jamais téléchargée au lancement.
 
 ### Icônes
 
-Style trait fin (1,5 px), arrondi, comme la maquette (Heroicons outline). Un seul jeu d'icônes dans toute l'app, déclaré dans `lib/core/theme/app_icons.dart`.
+Jeu unique dans toute l'app : **Unicons Line** (IconScout, v4.3.1), trait d'environ 2 px, arrondi. La maquette montre des Heroicons : elle fixe l'emplacement et le sens des icônes, pas leur dessin.
+
+- Fichiers SVG dans `assets/icons/`, licence dans `third_party/unicons/LICENSE`.
+- Chaque icône est déclarée dans `AppIcons` (`lib/core/theme/app_icons.dart`), nommée selon son usage (`favorite`, pas `heart`).
+- Affichage uniquement avec `AppIcon`, jamais `Icon(Icons.…)` ni `SvgPicture` directement dans un écran.
 
 ## Composants réutilisables
 
@@ -64,6 +68,7 @@ Avant d'en créer un nouveau, vérifier cette liste.
 
 | Composant               | Variantes et paramètres clés                                                                                  | Écrans                          |
 | ----------------------- | ------------------------------------------------------------------------------------------------------------- | ------------------------------- |
+| `AppIcon`               | `asset` (constante `AppIcons`), `size`, `color`, `semanticLabel` ; suit l'`IconTheme` par défaut              | Partout                         |
 | `AppButton`             | `primary`, `secondary` (contour), `danger`, `text` ; `icon`, `loading`, `expanded`                            | Partout                         |
 | `AppTextField`          | `label`, `hint`, `helper`, `error`, `prefix` (texte ou icône), `suffix` (icône ou unité « FCFA »), `required` | A2, A7, B3, E1, E4, D7          |
 | `PhoneField`            | Préfixe +228 fixe, format `90 12 34 56`                                                                       | A2, A9, D7                      |
