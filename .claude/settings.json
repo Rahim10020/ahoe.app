@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter analyze:*)",
+      "Bash(flutter test:*)",
+      "Bash(dart format:*)",
+      "Bash(dart run build_runner:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)"
+    ],
+    "ask": [
+      "Bash(flutter pub add:*)",
+      "Bash(git commit:*)",
+      "Edit(pubspec.yaml)",
+      "Edit(analysis_options.yaml)"
+    ],
+    "deny": [
+      "Bash(git push:*)",
+      "Edit(docs/**)",
+      "Edit(CLAUDE.md)"
+    ]
+  }
+}

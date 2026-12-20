@@ -1,1 +1,44 @@
 include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+  language:
+    strict-casts: true
+    strict-inference: true
+    strict-raw-types: true
+  errors:
+    missing_required_param: error
+    missing_return: error
+
+linter:
+  rules:
+    # Readability
+    - always_declare_return_types
+    - prefer_single_quotes
+    - require_trailing_commas
+    - sort_constructors_first
+    - prefer_final_locals
+    - prefer_final_in_for_each
+    - unnecessary_lambdas
+    # Widgets
+    - prefer_const_constructors
+    - prefer_const_constructors_in_immutables
+    - prefer_const_declarations
+    - prefer_const_literals_to_create_immutables
+    - use_key_in_widget_constructors
+    - sized_box_for_whitespace
+    - use_colored_box
+    - use_decorated_box
+    # Safety
+    - avoid_dynamic_calls
+    - avoid_print
+    - cancel_subscriptions
+    - close_sinks
+    - unawaited_futures
+    - use_build_context_synchronously
+    - only_throw_errors
+    # No dead code
+    - avoid_unused_constructor_parameters
+    - unnecessary_await_in_return
