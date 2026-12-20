@@ -60,12 +60,16 @@ void main() {
       (asset) => asset.startsWith('assets/icons/'),
     );
 
-    expect(icons, hasLength(59));
+    expect(icons, hasLength(63));
     expect(
       icons,
       containsAll([
         AppIcons.home,
+        AppIcons.favoriteFilled,
         AppIcons.shower,
+        AppIcons.borehole,
+        AppIcons.well,
+        AppIcons.motoParking,
         AppIcons.report,
         AppIcons.logout,
       ]),

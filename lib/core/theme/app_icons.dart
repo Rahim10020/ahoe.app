@@ -3,6 +3,7 @@ abstract final class AppIcons {
   static const String home = 'assets/icons/home.svg';
   static const String search = 'assets/icons/search.svg';
   static const String favorite = 'assets/icons/heart.svg';
+  static const String favoriteFilled = 'assets/icons/heart-solid.svg';
   static const String add = 'assets/icons/plus.svg';
   static const String profile = 'assets/icons/user.svg';
   static const String notifications = 'assets/icons/bell.svg';
@@ -24,9 +25,12 @@ abstract final class AppIcons {
   static const String shower = 'assets/icons/shower.svg';
   static const String toilet = 'assets/icons/toilet-paper.svg';
   static const String water = 'assets/icons/water.svg';
+  static const String borehole = 'assets/icons/borehole.svg';
+  static const String well = 'assets/icons/well.svg';
   static const String electricity = 'assets/icons/bolt.svg';
   static const String wifi = 'assets/icons/wifi.svg';
   static const String parking = 'assets/icons/car.svg';
+  static const String motoParking = 'assets/icons/motorcycle.svg';
   static const String building = 'assets/icons/building.svg';
   static const String houseUser = 'assets/icons/house-user.svg';
   static const String key = 'assets/icons/key-skeleton.svg';

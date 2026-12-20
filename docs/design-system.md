@@ -56,6 +56,7 @@ Police : Inter, embarquée dans l'app, jamais téléchargée au lancement.
 Jeu unique dans toute l'app : **Unicons Line** (IconScout, v4.3.1), trait d'environ 2 px, arrondi. La maquette montre des Heroicons : elle fixe l'emplacement et le sens des icônes, pas leur dessin.
 
 - Fichiers SVG dans `assets/icons/`, licence dans `third_party/unicons/LICENSE`.
+- Exceptions dessinées pour Ahoe dans le même style : `borehole`, `well`, `motorcycle`, `flag`, `shower`, et `heart-solid` (dérivée d'Unicons).
 - Chaque icône est déclarée dans `AppIcons` (`lib/core/theme/app_icons.dart`), nommée selon son usage (`favorite`, pas `heart`).
 - Affichage uniquement avec `AppIcon`, jamais `Icon(Icons.…)` ni `SvgPicture` directement dans un écran.
 

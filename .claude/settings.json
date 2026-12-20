@@ -14,7 +14,8 @@
       "Bash(git commit:*)",
       "Edit(pubspec.yaml)",
       "Edit(analysis_options.yaml)",
-      "Edit(docs/**)"
+      "Edit(docs/**)",
+      "Edit(CLAUDE.md)"
     ],
     "deny": ["Bash(git push:*)"]
   }
