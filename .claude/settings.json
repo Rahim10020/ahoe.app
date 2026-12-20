@@ -15,10 +15,6 @@
       "Edit(pubspec.yaml)",
       "Edit(analysis_options.yaml)"
     ],
-    "deny": [
-      "Bash(git push:*)",
-      "Edit(docs/**)",
-      "Edit(CLAUDE.md)"
-    ]
+    "deny": ["Bash(git push:*)"]
   }
 }
