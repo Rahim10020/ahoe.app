@@ -85,6 +85,7 @@ Versions vues sur pub.dev en décembre 2026. Les lignes « à vérifier » n'ont
 | `pinput` | ^7.0.0 | Saisie du code |
 | `smart_auth` | ^4.0.1 | Lecture automatique du SMS sur Android |
 | `phone_numbers_parser` | ^9.0.28 | Validation des numéros +228 |
+| `flutter_svg` | ^2.6.0 | Icônes SVG (`AppIcon`) |
 | `cached_network_image` | ^4.1.2 | Photos en cache |
 | `image_picker` | ^1.2.4 | Galerie et appareil photo |
 | `flutter_image_compress` | ^2.5.1 | Compression WebP avant envoi |

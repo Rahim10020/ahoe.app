@@ -60,7 +60,15 @@ void main() {
       (asset) => asset.startsWith('assets/icons/'),
     );
 
-    expect(icons, hasLength(57));
-    expect(icons, containsAll([AppIcons.home, AppIcons.logout]));
+    expect(icons, hasLength(59));
+    expect(
+      icons,
+      containsAll([
+        AppIcons.home,
+        AppIcons.shower,
+        AppIcons.report,
+        AppIcons.logout,
+      ]),
+    );
   });
 }

@@ -21,6 +21,7 @@ abstract final class AppIcons {
   static const String history = 'assets/icons/history.svg';
   static const String bedroom = 'assets/icons/bed.svg';
   static const String bathroom = 'assets/icons/bath.svg';
+  static const String shower = 'assets/icons/shower.svg';
   static const String toilet = 'assets/icons/toilet-paper.svg';
   static const String water = 'assets/icons/water.svg';
   static const String electricity = 'assets/icons/bolt.svg';
@@ -50,6 +51,7 @@ abstract final class AppIcons {
   static const String check = 'assets/icons/check.svg';
   static const String info = 'assets/icons/info-circle.svg';
   static const String warning = 'assets/icons/exclamation-triangle.svg';
+  static const String report = 'assets/icons/flag.svg';
   static const String help = 'assets/icons/question-circle.svg';
   static const String edit = 'assets/icons/pen.svg';
   static const String delete = 'assets/icons/trash-alt.svg';
