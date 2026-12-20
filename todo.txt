@@ -1,0 +1,3 @@
+-- lire les docs
+-- ajouter les images des ecrans
+-- demander a claude code et commencer le codage
