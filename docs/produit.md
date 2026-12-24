@@ -101,7 +101,7 @@ Hors V1 (ne pas développer) :
 ### Contact
 
 - On peut tout consulter sans compte.
-- Appuyer sur **Appeler** ou **WhatsApp** demande un compte vérifié (code par SMS, WhatsApp ou appel, ou Google).
+- Appuyer sur **Appeler** ou **WhatsApp** demande un compte Google et un numéro vérifié par WhatsApp.
 - Le numéro du publieur n'est révélé qu'à un utilisateur vérifié.
 - Chaque ouverture de la feuille de contact crée une **demande** visible par le publieur.
 - 48 heures après, le chercheur reçoit : « Avez-vous visité ? » (conforme, différent, déjà loué, argent demandé avant la visite, pas encore).
@@ -115,9 +115,9 @@ Hors V1 (ne pas développer) :
 
 ### Vérification du numéro
 
-- Code à 6 chiffres, valable 10 minutes.
-- 3 essais, puis attente de 10 minutes.
-- Nombre maximal de codes par numéro et par jour : **à fixer** (proposition : 5), pour maîtriser le coût des SMS.
+- L'utilisateur envoie à Ahoe un message WhatsApp déjà écrit, valable 10 minutes. Pas de code par SMS ni par appel vocal.
+- 5 demandes par jour, par numéro et par compte.
+- Un numéro n'est vérifié que sur un seul compte. Numéros +228 seulement.
 
 ### Photos
 
