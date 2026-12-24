@@ -72,15 +72,18 @@ Une fonctionnalité peut importer `core/` et le `domain` de `listings/`. Elle n'
 
 ## Dépendances
 
-Versions vues sur pub.dev en décembre 2026. Les lignes « à vérifier » n'ont pas été contrôlées.
+Versions vues sur pub.dev le 24 décembre 2026. Flutter 3.47.0 (Dart 3.13) minimum, à cause de `freezed` 4.
 
 | Paquet | Version | Rôle |
 | --- | --- | --- |
 | `supabase_flutter` | ^2.18.5 | Auth, base, stockage, temps réel |
 | `flutter_riverpod` | ^3.5.0 | Gestion d'état |
 | `go_router` | ^18.2.1 | Navigation |
-| `freezed` (dev) + `freezed_annotation` | ^4.0.3 | Modèles immuables |
-| `json_serializable` (dev) + `json_annotation`, `build_runner` (dev) | à vérifier | Conversion JSON |
+| `freezed` (dev) | ^4.0.3 | Modèles immuables |
+| `freezed_annotation` | ^3.1.0 | Annotations de `freezed` (3.1.0 exigée par `freezed` 4.0.3) |
+| `json_serializable` (dev) | ^6.15.2 | Conversion JSON |
+| `json_annotation` | ^4.12.0 | Annotations JSON |
+| `build_runner` (dev) | ^2.17.2 | Génération de code |
 | `google_sign_in` | ^7.2.0 | Connexion Google |
 | `pinput` | ^7.0.0 | Saisie du code |
 | `smart_auth` | ^4.0.1 | Lecture automatique du SMS sur Android |
@@ -90,18 +93,19 @@ Versions vues sur pub.dev en décembre 2026. Les lignes « à vérifier » n'ont
 | `image_picker` | ^1.2.4 | Galerie et appareil photo |
 | `flutter_image_compress` | ^2.5.1 | Compression WebP avant envoi |
 | `flutter_map` | ^8.4.0 | Carte (fiche et publication) |
-| `latlong2` | à vérifier | Coordonnées pour flutter_map |
+| `latlong2` | ^0.10.1 | Coordonnées pour flutter_map |
 | `geolocator` | ^14.2.0 | Position actuelle |
 | `url_launcher` | ^6.3.3 | Appel et WhatsApp |
-| `share_plus` | à vérifier | Partager une annonce |
-| `connectivity_plus` | ^7.3.2 | Détection hors connexion |
-| `shared_preferences` | à vérifier | Favoris et dernières annonces en cache, brouillon local |
-| `firebase_core`, `firebase_messaging` | ^17.2.0 pour messaging | Notifications push |
+| `share_plus` | ^13.3.1 | Partager une annonce |
+| `connectivity_plus` | ^7.3.1 | Détection hors connexion (7.3.2 est en conflit avec `geolocator` 14.2.0) |
+| `shared_preferences` | ^2.5.6 | Favoris et dernières annonces en cache, brouillon local |
+| `firebase_core` | ^5.3.0 | Base de Firebase |
+| `firebase_messaging` | ^17.2.0 | Notifications push |
 | `flutter_local_notifications` | ^22.3.3 | Notifications au premier plan |
 | `skeletonizer` | ^3.0.0 | Squelettes de chargement |
-| `intl` + `flutter_localizations` | à vérifier / SDK | Textes, dates, nombres |
+| `intl` + `flutter_localizations` | ^0.20.3 / SDK | Textes, dates, nombres |
 | `sentry_flutter` | ^10.2.0 | Suivi des erreurs (étape 8) |
-| `flutter_lints` (dev) | à vérifier | Règles d'analyse |
+| `flutter_lints` (dev) | ^6.0.0 | Règles d'analyse |
 
 ## Riverpod
 
