@@ -23,7 +23,7 @@ District 1──* Listing
 | Champ | Type | Règle |
 | --- | --- | --- |
 | `id` | uuid | |
-| `phone` | texte | Format E.164 (`+22890123456`), unique, vérifié |
+| `phone` | texte ou null | Format E.164 (`+22890123456`), unique, vérifié. Vide tant que le numéro n'est pas vérifié |
 | `phoneVerifiedAt` | date ou null | Requis pour contacter ou publier |
 | `fullName` | texte ou null | Obligatoire pour terminer le profil |
 | `photoUrl` | texte ou null | |

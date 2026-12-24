@@ -28,7 +28,7 @@ lib/
     supabase/                  # supabase_provider.dart (client unique), table_names.dart
     connectivity/              # Provider d'état du réseau
   features/
-    auth/                      # A2 à A5, A9 (code, Google, session)
+    auth/                      # A2, A3, A5, A9 (Google, numéro vérifié, session)
     onboarding/                # A1, A6 à A8
     districts/                 # Liste des quartiers (cache)
     listings/                  # Modèle Listing partagé, ListingCard, ConditionsBlock, règles (total, statuts)
@@ -85,8 +85,6 @@ Versions vues sur pub.dev le 24 décembre 2026. Flutter 3.47.0 (Dart 3.13) minim
 | `json_annotation` | ^4.12.0 | Annotations JSON |
 | `build_runner` (dev) | ^2.17.2 | Génération de code |
 | `google_sign_in` | ^7.2.0 | Connexion Google |
-| `pinput` | ^7.0.0 | Saisie du code |
-| `smart_auth` | ^4.0.1 | Lecture automatique du SMS sur Android |
 | `phone_numbers_parser` | ^9.0.28 | Validation des numéros +228 |
 | `flutter_svg` | ^2.6.0 | Icônes SVG (`AppIcon`) |
 | `cached_network_image` | ^4.1.2 | Photos en cache |
@@ -128,8 +126,17 @@ Versions vues sur pub.dev le 24 décembre 2026. Flutter 3.47.0 (Dart 3.13) minim
 
 ### Authentification
 
-- Téléphone + code par SMS via Supabase Auth et un fournisseur SMS. Le choix du fournisseur et du canal WhatsApp ou vocal est une **décision ouverte** (étape 2) : vérifier ce que Supabase Auth accepte comme fournisseurs et canaux avant d'écrire le code.
-- Google : `google_sign_in` puis `signInWithIdToken`. Un compte Google doit ensuite vérifier un numéro avant de contacter ou de publier.
+- Connexion : Google seulement, avec `google_sign_in` puis `signInWithIdToken`.
+- Le numéro est vérifié au premier contact ou à la première publication, sans SMS et sans appel vocal. L'utilisateur envoie à Ahoe un message WhatsApp déjà écrit :
+  1. une Edge Function crée un code à usage unique, valable 10 minutes, lié au compte et au numéro saisi ;
+  2. l'app ouvre WhatsApp avec le message, qui contient le nom Ahoe et le code ;
+  3. l'API WhatsApp de Meta (Cloud API) transmet le message et le numéro de l'expéditeur à une deuxième Edge Function ;
+  4. cette fonction contrôle la signature de Meta, le code et le numéro, puis renseigne `phone` et `phoneVerifiedAt`.
+- Si l'utilisateur cache son numéro sur WhatsApp, Meta ne le transmet pas. La fonction lui répond avec le bouton de partage du numéro prévu par l'API.
+- Meta ne facture pas les messages reçus. Ne jamais envoyer de message payant (modèle) depuis Ahoe sans l'accord de Rahim.
+- Le numéro WhatsApp d'Ahoe ne doit pas déjà être utilisé dans l'application WhatsApp.
+- Secours si le branchement à Meta est bloqué : l'équipe vérifie les premiers publieurs à la main, avec le même message.
+- La table des codes en attente se propose à Rahim avant d'être créée.
 - Le profil utilisateur vit dans une table `profiles` liée à `auth.users`.
 
 ### Base de données
@@ -163,7 +170,7 @@ Firebase Cloud Messaging pour l'envoi. Une Edge Function reçoit les événement
 
 - Deux projets Supabase : `dev` et `prod`.
 - Variables passées par `--dart-define-from-file=env/dev.json` (URL Supabase, clé publique `anon`).
-- Aucune clé secrète (`service_role`, clés SMS) dans l'app ni dans Git : elles restent dans Supabase.
+- Aucune clé secrète (`service_role`, clés de l'API WhatsApp) dans l'app ni dans Git : elles restent dans Supabase.
 
 ## Gestion des erreurs
 

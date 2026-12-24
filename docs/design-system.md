@@ -72,8 +72,7 @@ Avant d'en créer un nouveau, vérifier cette liste.
 | `AppIcon`               | `asset` (constante `AppIcons`), `size`, `color`, `semanticLabel` ; suit l'`IconTheme` par défaut              | Partout                         |
 | `AppButton`             | `primary`, `secondary` (contour), `danger`, `text` ; `icon`, `loading`, `expanded`                            | Partout                         |
 | `AppTextField`          | `label`, `hint`, `helper`, `error`, `prefix` (texte ou icône), `suffix` (icône ou unité « FCFA »), `required` | A2, A7, B3, E1, E4, D7          |
-| `PhoneField`            | Préfixe +228 fixe, format `90 12 34 56`                                                                       | A2, A9, D7                      |
-| `OtpInput`              | 6 cases, état erreur, remplissage automatique                                                                 | A3, A5                          |
+| `PhoneField`            | Préfixe +228 fixe, format `90 12 34 56`                                                                       | A3, D7                          |
 | `SelectField`           | Ouvre une liste ou une feuille du bas                                                                         | A7, E1, E4                      |
 | `AppChip` / `ChipGroup` | Simple ou multiple, `icon`, `chevron`                                                                         | B1, B3, A8, E1, E3              |
 | `FilterBar`             | Icône filtres avec pastille + puces Budget, Type, Quartier                                                    | B1, B2                          |
