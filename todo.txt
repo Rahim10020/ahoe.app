@@ -1,0 +1,4 @@
+Lis CLAUDE.md et tous les fichiers de docs/. On fait seulement l'étape 0 (Socle) de docs/feuille-de-route.md.
+Propose d'abord un plan : les fichiers à créer, les paquets utiles à cette étape et un identifiant d'application pour remplacer com.example.ahoe_app. N'écris rien avant mon accord.
+Ne crée aucun compte ni projet Supabase : dis-moi ce que je dois faire moi-même.
+Prévois aussi de nettoyer les docs : retire la note sur les anciennes captures dans ecrans.md et, dans la feuille de route, les décisions déjà prises (couleurs et police, nouvelles captures).
